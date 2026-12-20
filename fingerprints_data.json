@@ -25557,6 +25557,22 @@
             "website": "https://www.elromco.com",
             "icon": "Elromco.svg"
         },
+        "EmDash": {
+            "cats": [
+                1
+            ],
+            "meta": {
+                "generator": [
+                    "^emdash(?:\\s([\\d.]+))?$\\;version:\\1"
+                ]
+            },
+            "implies": [
+                "Astro"
+            ],
+            "description": "EmDash is an open-source CMS built on Astro that runs on Cloudflare Workers or Node.js.",
+            "website": "https://emdashcms.com",
+            "icon": "EmDash.svg"
+        },
         "Email Encoder for Wordpress": {
             "cats": [
                 5,
@@ -37287,6 +37303,25 @@
             "cpe": "cpe:2.3:a:hostinger:hostinger:*:*:*:*:*:*:*:*",
             "icon": "Hostinger.svg"
         },
+        "Hostinger AI Builder": {
+            "cats": [
+                51
+            ],
+            "headers": {
+                "x-powered-by": "^(?:hostinger ai builder|hostinger horizons|hostingerwebsitebuilder)$"
+            },
+            "scriptSrc": [
+                "userapp\\.zyrosite\\.com/"
+            ],
+            "meta": {
+                "generator": [
+                    "^hostinger (?:ai builder|horizons|website builder)$"
+                ]
+            },
+            "description": "Hostinger AI Builder (formerly Hostinger Website Builder and Hostinger Horizons) is a website and web app builder with a drag-and-drop editor and an AI agent mode that generates sites from text prompts.",
+            "website": "https://www.hostinger.com/ai-builder",
+            "icon": "Hostinger.svg"
+        },
         "Hostinger CDN": {
             "cats": [
                 31
@@ -37295,41 +37330,6 @@
                 "server": "hcdn"
             },
             "description": "Hostinger Content Delivery Network (CDN).",
-            "website": "https://www.hostinger.com",
-            "icon": "Hostinger.svg"
-        },
-        "Hostinger Horizons": {
-            "cats": [
-                51
-            ],
-            "headers": {
-                "x-powered-by": "^hostinger horizons$"
-            },
-            "meta": {
-                "generator": [
-                    "^hostinger horizons$"
-                ]
-            },
-            "description": "Hostinger Horizons is a no-code web app builder designed to simplify web application creation without requiring programming knowledge.",
-            "website": "https://www.hostinger.com/horizons",
-            "icon": "Hostinger.svg"
-        },
-        "Hostinger Website Builder": {
-            "cats": [
-                51
-            ],
-            "scriptSrc": [
-                "userapp\\.zyrosite\\.com/"
-            ],
-            "meta": {
-                "generator": [
-                    "hostinger website builder"
-                ]
-            },
-            "implies": [
-                "Vue.js"
-            ],
-            "description": "Hostinger Website Builder is a web-based platform that allows users to create and design websites without needing to write code or have extensive technical knowledge.",
             "website": "https://www.hostinger.com",
             "icon": "Hostinger.svg"
         },
@@ -38813,7 +38813,7 @@
                 31
             ],
             "headers": {
-                "x-cdn": "incapsula",
+                "x-cdn": "^imperva",
                 "x-iinfo": ""
             },
             "scriptSrc": [
@@ -71515,6 +71515,9 @@
             "cats": [
                 32,
                 90,
+                29,
+                76,
+                52,
                 5
             ],
             "js": [
@@ -77481,6 +77484,33 @@
             "description": "Solvemate is a customer service automation platform that enables brands to deliver quality customer service through meaningful conversations via chatbots.",
             "website": "https://www.solvemate.com",
             "icon": "Solvemate.svg"
+        },
+        "Solvexo": {
+            "cats": [
+                6
+            ],
+            "js": [
+                "solvexo",
+                "solvexo.platform",
+                "solvexo.shop"
+            ],
+            "headers": {
+                "x-powered-by": "^solvexo$",
+                "x-solvexo-platform": "",
+                "x-solvexo-store": ""
+            },
+            "scriptSrc": [
+                "/_solvexo/storefront\\.js"
+            ],
+            "meta": {
+                "generator": [
+                    "^solvexo$"
+                ],
+                "solvexo-shop-id": []
+            },
+            "description": "Solvexo is an all-in-one commerce platform for online stores, point of sale, digital products and services.",
+            "website": "https://www.solvexo.store",
+            "icon": "Solvexo.png"
         },
         "Solvvy": {
             "cats": [
@@ -87166,6 +87196,20 @@
             "website": "https://www.ueeshop.com",
             "icon": "Ueeshop.png"
         },
+        "Ultanimus": {
+            "cats": [
+                10
+            ],
+            "js": [
+                "ultanimus.track"
+            ],
+            "scriptSrc": [
+                "[/.]ultanimus\\.com/s\\.js"
+            ],
+            "description": "Ultanimus is a cookieless web and product analytics platform.",
+            "website": "https://ultanimus.com",
+            "icon": "Ultanimus.svg"
+        },
         "Ultimate": {
             "cats": [
                 52,
@@ -94396,6 +94440,19 @@
             "description": "Wrike is a cloud-based project management and collaboration platform.",
             "website": "https://www.wrike.com",
             "icon": "Wrike.png"
+        },
+        "WriteFreely": {
+            "cats": [
+                11
+            ],
+            "meta": {
+                "generator": [
+                    "^writefreely$"
+                ]
+            },
+            "description": "WriteFreely is a free, open-source, minimalist blogging platform that federates over ActivityPub.",
+            "website": "https://writefreely.org",
+            "icon": "WriteFreely.png"
         },
         "Wt": {
             "cats": [
