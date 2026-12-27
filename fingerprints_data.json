@@ -9773,6 +9773,24 @@
             "website": "https://lets-blade.com",
             "icon": "Blade.svg"
         },
+        "Blade React Bridge": {
+            "cats": [
+                18
+            ],
+            "js": [
+                "bladereact.version"
+            ],
+            "scriptSrc": [
+                "/blade-react/runtime\\.js"
+            ],
+            "implies": [
+                "Laravel",
+                "React"
+            ],
+            "description": "Blade React Bridge turns native Laravel Blade into a React single-page application without writing React, with automatic site lightening.",
+            "website": "https://github.com/kull-works/blade-react-bridge",
+            "icon": "Blade React Bridge.svg"
+        },
         "Blankshield": {
             "cats": [
                 16
@@ -10873,6 +10891,17 @@
             "description": "BookVisit is an online booking and channel management platform used by hotels and tourism organizations, primarily in Scandinavia.",
             "website": "https://bookvisit.com",
             "icon": "BookVisit.svg"
+        },
+        "BookWyrm": {
+            "cats": [
+                2
+            ],
+            "scriptSrc": [
+                "/static/js/bookwyrm\\.[0-9a-f]+\\.js"
+            ],
+            "description": "BookWyrm is a free, open-source social network for tracking and reviewing books that federates over ActivityPub.",
+            "website": "https://joinbookwyrm.com",
+            "icon": "BookWyrm.png"
         },
         "Bookafy": {
             "cats": [
@@ -17957,6 +17986,27 @@
             "description": "CommerceHQ is a high-conversion ecommerce store system engineered for online retail operations.",
             "website": "https://commercehq.com",
             "icon": "CommerceHQ.svg"
+        },
+        "CommerceOS": {
+            "cats": [
+                1,
+                6
+            ],
+            "headers": {
+                "x-cos-render": "",
+                "x-cos-theme": ""
+            },
+            "scriptSrc": [
+                "/_cos/rt/platform\\.[0-9a-f]+\\.js"
+            ],
+            "meta": {
+                "generator": [
+                    "^commerceos$"
+                ]
+            },
+            "description": "CommerceOS is a platform for building and running online stores and business websites, with themes, bookings and payments.",
+            "website": "https://www.trycommerceos.com",
+            "icon": "CommerceOS.svg"
         },
         "Commercelayer": {
             "cats": [
@@ -31104,6 +31154,22 @@
             "website": "https://www.friendbuy.com",
             "icon": "Friendbuy.svg"
         },
+        "Friendica": {
+            "cats": [
+                2
+            ],
+            "headers": {
+                "x-friendica-version": "^([\\d.]+)\\;version:\\1"
+            },
+            "meta": {
+                "generator": [
+                    "^friendica ([\\d.]+)\\;version:\\1"
+                ]
+            },
+            "description": "Friendica is a free, open-source decentralised social network server that federates with other servers over ActivityPub, diaspora* and OStatus.",
+            "website": "https://friendi.ca",
+            "icon": "Friendica.png"
+        },
         "Friendly Analytics": {
             "cats": [
                 10
@@ -31543,6 +31609,22 @@
             "description": "Fundraise Up is a platform for online donations.",
             "website": "https://fundraiseup.com",
             "icon": "Fundraise Up.svg"
+        },
+        "Funkwhale": {
+            "cats": [
+                38
+            ],
+            "meta": {
+                "application-name": [
+                    "^funkwhale$"
+                ],
+                "generator": [
+                    "^funkwhale$"
+                ]
+            },
+            "description": "Funkwhale is a free, open-source platform for hosting, sharing and listening to music and podcasts that federates over ActivityPub.",
+            "website": "https://funkwhale.audio",
+            "icon": "Funkwhale.svg"
         },
         "Funnel Science": {
             "cats": [
@@ -38416,6 +38498,14 @@
             "description": "Icegram is a WordPress plugin designed to grow subscribers and increase conversions.",
             "website": "https://www.icegram.com",
             "icon": "Icegram.svg"
+        },
+        "Iceshrimp.NET": {
+            "cats": [
+                2
+            ],
+            "description": "Iceshrimp.NET is a free, open-source decentralised microblogging server written in .NET that federates over ActivityPub.",
+            "website": "https://iceshrimp.net",
+            "icon": "Iceshrimp.NET.png"
         },
         "IconScout": {
             "cats": [
@@ -57615,6 +57705,14 @@
             "website": "https://owids.com",
             "icon": "Owids.svg"
         },
+        "Owncast": {
+            "cats": [
+                103
+            ],
+            "description": "Owncast is a free, open-source, self-hosted live video streaming and chat server.",
+            "website": "https://owncast.online",
+            "icon": "Owncast.svg"
+        },
         "Ownpage": {
             "cats": [
                 76
@@ -60384,6 +60482,14 @@
             "description": "PieEye is a data privacy solution for ecommerce platforms that supports privacy compliance requirements.",
             "website": "https://pii.ai",
             "icon": "PieEye.svg"
+        },
+        "PieFed": {
+            "cats": [
+                2
+            ],
+            "description": "PieFed is a free, open-source link aggregator and discussion forum that federates with Lemmy and other servers over ActivityPub.",
+            "website": "https://join.piefed.social",
+            "icon": "PieFed.png"
         },
         "Piggy": {
             "cats": [
@@ -70327,6 +70433,19 @@
             "website": "https://www.stnvideo.com",
             "icon": "STN Video.svg"
         },
+        "STTC by Sanitize": {
+            "cats": [
+                57
+            ],
+            "meta": {
+                "generator": [
+                    "^sttc$"
+                ]
+            },
+            "description": "STTC is an HTML-first, Bun-native static site renderer with components, images, SEO and discovery output built in.",
+            "website": "https://github.com/asgerkrause/sttc",
+            "icon": "STTC.svg"
+        },
         "STUDIO": {
             "cats": [
                 51
@@ -73045,6 +73164,14 @@
             "description": "Sharing is a platform for AI-generated websites, offering tools for web creation and site building.",
             "website": "https://web.sharing.tw",
             "icon": "Sharing.svg"
+        },
+        "Sharkey": {
+            "cats": [
+                2
+            ],
+            "description": "Sharkey is a free, open-source decentralised microblogging server, a fork of Misskey, that federates over ActivityPub.",
+            "website": "https://joinsharkey.org",
+            "icon": "Sharkey.png"
         },
         "SharpSpring": {
             "cats": [
@@ -76686,6 +76813,22 @@
             "description": "Smilii is a family-owned web hosting provider and internet domain registrar offering domain registration and website hosting services.",
             "website": "https://smilii.net",
             "icon": "Smilii.svg"
+        },
+        "Smith \u0026 Victory": {
+            "cats": [
+                51
+            ],
+            "headers": {
+                "x-powered-by": "^smith \u0026 victory$"
+            },
+            "meta": {
+                "generator": [
+                    "^smith \u0026 victory$"
+                ]
+            },
+            "description": "Smith \u0026 Victory is a German marketing agency that builds and manages websites for its clients.",
+            "website": "https://www.smithvictory.de",
+            "icon": "Smith \u0026 Victory.svg"
         },
         "Smootify": {
             "cats": [
@@ -94332,6 +94475,19 @@
             "website": "https://www.workday.com",
             "icon": "Workday.svg"
         },
+        "Workfile": {
+            "cats": [
+                51
+            ],
+            "meta": {
+                "generator": [
+                    "^workfile$"
+                ]
+            },
+            "description": "Workfile is a website builder that makes and hosts sites for small businesses from a conversation with AI.",
+            "website": "https://workfile.io",
+            "icon": "Workfile.svg"
+        },
         "Workplace by Meta": {
             "cats": [
                 19
@@ -96177,6 +96333,24 @@
             "website": "https://zadarma.com",
             "icon": "Zadarma.svg"
         },
+        "Zaher": {
+            "cats": [
+                6
+            ],
+            "headers": {
+                "x-powered-by": "^zaher$",
+                "x-zaher-version": ""
+            },
+            "meta": {
+                "generator": [
+                    "^zaher$"
+                ],
+                "zaher-version": []
+            },
+            "description": "Zaher is a hosted ecommerce platform for selling physical and digital products, bookings and memberships, aimed at businesses in Saudi Arabia and the Gulf.",
+            "website": "https://zaher.io",
+            "icon": "Zaher.svg"
+        },
         "Zakeke": {
             "cats": [
                 76
@@ -96858,6 +97032,14 @@
             "website": "https://zieny.com",
             "icon": "Zieny.svg"
         },
+        "Zig": {
+            "cats": [
+                27
+            ],
+            "description": "Zig is a general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software.",
+            "website": "https://ziglang.org",
+            "icon": "Zig.svg"
+        },
         "Ziggy": {
             "cats": [
                 59
@@ -96887,6 +97069,22 @@
             "website": "https://www.zimbra.com/",
             "cpe": "cpe:2.3:a:zimbra:zimbra:*:*:*:*:*:*:*:*",
             "icon": "Zimbra.svg"
+        },
+        "Zine": {
+            "cats": [
+                57
+            ],
+            "meta": {
+                "generator": [
+                    "^zine(?: v?([\\d\\.]+))?$\\;version:\\1"
+                ]
+            },
+            "implies": [
+                "Zig"
+            ],
+            "description": "Zine is a static site generator written in Zig.",
+            "website": "https://zine-ssg.io",
+            "icon": "default.svg"
         },
         "ZingChart": {
             "cats": [
@@ -98854,6 +99052,22 @@
             ],
             "website": "https://www.fraud0.com/",
             "icon": "fraud0.png"
+        },
+        "freeehouse": {
+            "cats": [
+                51
+            ],
+            "headers": {
+                "x-powered-by": "^freeehouse$"
+            },
+            "meta": {
+                "generator": [
+                    "^freeehouse$"
+                ]
+            },
+            "description": "freeehouse is a German website builder and managed website service for small businesses.",
+            "website": "https://www.freeehouse.de",
+            "icon": "freeehouse.svg"
         },
         "freewebstore": {
             "cats": [
@@ -101581,6 +101795,14 @@
             "description": "vFairs is an event management platform for organizing customizable in-person and virtual events.",
             "website": "https://www.vfairs.com",
             "icon": "vFairs.svg"
+        },
+        "vaaling": {
+            "cats": [
+                75
+            ],
+            "description": "vaaling is a German email hosting and domain provider.",
+            "website": "https://vaaling.de",
+            "icon": "vaaling.svg"
         },
         "vcita": {
             "cats": [
